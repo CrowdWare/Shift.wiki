@@ -1,4 +1,18 @@
 From version 1.1.0 on you are able to create and load plugins to SHIFT.
+This possibility is a real amazing feature you can have because QML is really awesome ;-)
+At the moment there is only one function that we can call on the backend.
+
+```c++
+void HttpGet(QString url);
+
+```
+Where the result is stored into:
+
+```c++
+
+backend.result
+```
+Let us know if you require more native methods.
 
 To create a plugin you have to create a new folder under the data directory /storage/emulated/0/crowdware/shift/plugins.
 In the following case I have created a folder named Diaspora.
