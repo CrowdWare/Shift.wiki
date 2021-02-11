@@ -1,0 +1,1 @@
+From version 1.1.0 on you are able to create and load plugins to SHIFT.
