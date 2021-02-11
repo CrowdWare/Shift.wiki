@@ -1,6 +1,6 @@
 From version 1.1.0 on you are able to create and load plugins to SHIFT.
 
-To create a plugin you have to create a new folder under the data directory /storage/emulated/0/crowdware/SHIFT/plugins.
+To create a plugin you have to create a new folder under the data directory /storage/emulated/0/crowdware/shift/plugins.
 In the following case I have created a folder named Diaspora.
 Inside of this directory I have created a plugin-description file named *plugin.qml* (this file should exactly be named like this).
 
@@ -10,7 +10,7 @@ import at.crowdware.backend 1.0
 Plugin 
 {
     title: "Diaspora"
-    source: "file:///storage/emulated/0/CrowdWare/SHIFT/plugins/Diaspora/diaspora.qml"
+    source: "file:///storage/emulated/0/CrowdWare/shift/plugins/Diaspora/diaspora.qml"
 }
 ```
 
