@@ -27,6 +27,15 @@ Page
 	id: page
 	title: "Diaspora"
 
+	Connections
+	{
+		target: backend
+		onResultChanged: 
+		{
+			caption.text = backend.result;
+		}
+	}
+
 	Text 
 	{	
 		id: caption	
@@ -39,6 +48,22 @@ Page
 		anchors.leftMargin: page.width / 10
 		anchors.rightMargin: page.width / 10
 		wrapMode: Text.WordWrap
+	}
+
+	Button
+	{
+		anchors.bottom: parent.bottom
+                font.pointSize: 20
+		anchors.leftMargin: page.width / 10
+		anchors.rightMargin: page.width / 10
+		anchors.bottomMargin: page.width / 20
+     	        anchors.left: parent.left
+                anchors.right: parent.right
+		height: page.height / 8
+                text: "CLICK ME"
+		Material.background: Material.Blue
+		
+		onClicked: backend.HttpGet("http://artanidosatcrowdwareat.pythonanywhere.com/")
 	}
 }
 ```
