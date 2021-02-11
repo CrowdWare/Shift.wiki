@@ -10,7 +10,7 @@ import at.crowdware.backend 1.0
 Plugin 
 {
     title: "Diaspora"
-    source: "file:///storage/emulated/0/CrowdWare/shift/plugins/Diaspora/diaspora.qml"
+    source: "file:///storage/emulated/0/crowdware/shift/plugins/Diaspora/diaspora.qml"
 }
 ```
 
